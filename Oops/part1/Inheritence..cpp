@@ -25,6 +25,12 @@ public:
     {
         cout << "Engine stopped for vehicle " << name << endl;
     }
+
+    // dtor of base class
+    ~Vehicle()
+    {
+        cout << "Vehicle class dtor" << endl;
+    }
 };
 
 class Car : public Vehicle
@@ -43,6 +49,10 @@ public:
     void startAc()
     {
         cout << "AC has started for " << name << endl;
+    }
+    ~Car()
+    {
+        cout << "Car class dtor called" << endl;
     }
 };
 
