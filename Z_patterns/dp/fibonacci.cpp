@@ -4,7 +4,7 @@ unordered_map<int, int> dp;
 int fibonacci(int n)
 {
     if (n == 0 || n == 1)
-        return n;
+        return dp[n] = n;
     if (dp.find(n) != dp.end())
         return dp[n];
     // we have to write it on diary
